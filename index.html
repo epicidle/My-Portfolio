@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jandel Kenneth Estacio - Software Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="#home" class="nav-logo">
+                <img src="media/jandel.jpg" alt="Jandel Profile" class="nav-profile-pic">
+                <span>Jandel</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="container">
+            <h1>Hello, I'm Jandel Kenneth Estacio</h1>
+            <p class="subtitle">I'm a software developer building reliable web applications and innovative IoT
+                solutions.</p>
+            <a href="#projects" class="btn btn-primary">View My Projects</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+        </div>
+    </header>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Me</h2>
+                    <p>I'm a detail-oriented developer with a strong focus on project delivery. I thrive on
+                        problem-solving and have a knack for identifying and debugging issues to ensure a clean,
+                        functional product.</p>
+                    <p>As a curious and quick learner, I'm adept at researching and implementing new technologies. My
+                        commitment to time management means I consistently deliver reliable code and meet project
+                        deadlines.</p>
+                </div>
+                <div class="about-skills">
+                    <h3>My Toolkit</h3>
+                    <div class="skills-grid">
+                        <span>JavaScript</span>
+                        <span>Node.js</span>
+                        <span>HTML & CSS</span>
+                        <span>SQL</span>
+                        <span>C#</span>
+                        <span>Flutter</span>
+                        <span>ESP32 / IoT</span>
+                        <span>Firebase</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>Featured Projects</h2>
+            <div class="projects-grid">
+
+                <div class="project-card">
+                    <div class="ribbon"><span>Ongoing</span></div> <img src="media/furina.png"
+                        alt="Project Furina Screenshot" class="project-image">
+                    <div class="project-card-content">
+                        <h3>Project F.U.R.I.N.A.</h3>
+                        <p>A 4th-year capstone project, Project F.U.R.I.N.A. is an IoT device that predicts early red
+                            tides using pH, turbidity, and temperature sensors and a camera. My key responsibilities
+                            included writing the ESP32 code for the sensors, managing the hardware wiring and assembly,
+                            designing the database architecture, and building the web application's backend.</p>
+                        <div class="project-tech">
+                            <span>ESP32 (Firmware)</span> <span>Node.js (Backend)</span>
+                            <span>JavaScript</span>
+                            <span>Firebase</span>
+                            <span>Flutter (App)</span> <span>HTML/CSS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="media/filehaven.png" alt="FileHaven Screenshot" class="project-image">
+                    <div class="project-card-content">
+                        <h3>FileHaven</h3>
+                        <p>A web-based file management application, similar to Google Drive, built with a focus on
+                            real-time synchronization.</p>
+                        <div class="project-tech">
+                            <span>HTML/CSS</span>
+                            <span>JavaScript</span>
+                            <span>Firebase</span>
+                            <span>Cloudinary</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/epicidle/realtime-folder-update" class="btn btn-secondary"
+                                target="_blank" rel="noopener noreferrer">GitHub
+                                Repo</a>
+                            <a href="https://epicidle.github.io/realtime-folder-update/" class="btn btn-primary"
+                                target="_blank" rel="noopener noreferrer">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="projects-footer">
+                <p>Want to see more? Check out my full profile on GitHub.</p>
+                <a href="https://github.com/epicidle" class="btn btn-primary" target="_blank"
+                    rel="noopener noreferrer">Visit My GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p>I'm currently open to new opportunities. My inbox is always open!</p>
+            <div class="contact-links">
+
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=estaciojandel8@gmail.com&su=Portfolio%20Inquiry"
+                    class="contact-icon" target="_blank" rel="noopener noreferrer">
+
+                    <img src="https://img.icons8.com/ios-filled/40/CED4DA/mail.png" alt="Email Icon">
+                    <span>Gmail</span>
+                </a>
+
+                <a href="https://github.com/epicidle" class="contact-icon" target="_blank" rel="noopener noreferrer">
+                    <img src="https://img.icons8.com/ios-filled/40/CED4DA/github.png" alt="GitHub Icon">
+                    <span>GitHub</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Jandel Estacio. Built by me.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const navLinks = document.querySelectorAll(".nav-menu a");
+            const sections = [];
+            const navHeight = document.querySelector(".navbar").offsetHeight;
+
+            navLinks.forEach(link => {
+                const section = document.querySelector(link.getAttribute("href"));
+                if (section) {
+                    sections.push(section);
+                }
+            });
+
+            function changeNav() {
+                let index = sections.length;
+
+                // Find the current section
+                while (--index && window.scrollY + navHeight + 50 < sections[index].offsetTop) { } // 50px buffer
+
+                // Remove 'active' from all
+                navLinks.forEach(link => link.classList.remove("active"));
+
+                // Add 'active' to the current link
+                if (navLinks[index]) {
+                    navLinks[index].classList.add("active");
+                }
+            }
+
+            // Run on load and on scroll
+            changeNav();
+            window.addEventListener("scroll", changeNav);
+        });
+    </script>
+
+</body>
+
+</html>

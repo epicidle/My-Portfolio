@@ -309,56 +309,6 @@ section {
     margin-top: 3rem;
 }
 
-/* ======== EXPERIENCE TEXT SECTION (For SEO) ======== */
-.experience-text {
-    background: var(--bg-dark-primary);
-    padding: 4rem 0;
-    /* borders now handled by the universal rule above */
-}
-
-.exp-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 2rem;
-}
-
-.exp-block {
-    background: var(--bg-dark-primary);
-    border: 1px solid var(--border-dark);
-    border-radius: 8px;
-    padding: 1.5rem 2rem;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-    transition: all 0.3s ease;
-}
-
-.exp-block:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
-}
-
-.exp-block h3 {
-    color: var(--primary-color);
-    margin-bottom: 0.5rem;
-}
-.exp-block h4 {
-    color: var(--text-light-primary);
-    margin-top: 0.5rem;
-    margin-bottom: 0.25rem;
-}
-.exp-block ul {
-    padding-left: 1.2rem;
-    margin-top: 0.5rem;
-}
-.exp-block li {
-    margin-bottom: 0.3rem;
-}
-
-@media (max-width: 768px) {
-    .exp-grid {
-        grid-template-columns: 1fr;
-    }
-}
-
 /* ======== RESUME SECTION (IMAGE) ======== */
 .resume {
     background: var(--bg-dark-secondary);

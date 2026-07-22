@@ -3,15 +3,15 @@
     /* New dark-theme-friendly accent color */
     --primary-color: #08a090; /* A deep, rich teal */
     --primary-hover: #067e72; /* A slightly darker hover */
-    
+
     /* New Dark Theme Variables */
-    --bg-dark-primary: rgba(25, 36, 40); /* Your color */
-    --bg-dark-secondary: #212529;      /* A slightly lighter dark for contrast */
-    --text-light-primary: #F8F9FA;    /* For headings */
+    --bg-dark-primary: #192428; /* Your color */
+    --bg-dark-secondary: #212529; /* A slightly lighter dark for contrast */
+    --text-light-primary: #F8F9FA; /* For headings */
     --text-light-secondary: #CED4DA; /* For body text */
     --border-dark: #495057;
     --white: #FFFFFF; /* Still useful for buttons */
-    
+
     --font-heading: 'Montserrat', sans-serif;
     --font-body: 'Roboto', sans-serif;
 }
@@ -28,8 +28,8 @@ html {
 
 body {
     font-family: var(--font-body);
-    background-color: var(--bg-dark-primary); /* Set main background */
-    color: var(--text-light-secondary);      /* Set main text color */
+    background-color: var(--bg-dark-primary);
+    color: var(--text-light-secondary);
     line-height: 1.6;
 }
 
@@ -39,20 +39,45 @@ body {
     padding: 0 2rem;
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
     font-family: var(--font-heading);
-    color: var(--text-light-primary); /* Change heading color to light */
+    color: var(--text-light-primary);
     margin-bottom: 1rem;
 }
 
-h1 { font-size: 3rem; }
-h2 { font-size: 2.5rem; text-align: center; margin-bottom: 2.5rem; }
-h3 { font-size: 1.5rem; }
-p { margin-bottom: 1rem; }
-a { color: var(--primary-color); text-decoration: none; }
+h1 {
+    font-size: 3rem;
+}
+h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+h3 {
+    font-size: 1.5rem;
+}
+p {
+    margin-bottom: 1rem;
+}
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+}
 
 section {
     padding: 5rem 0;
+}
+
+/* ======== SECTION DIVIDERS ======== */
+/* Adds a consistent bottom border to every content section */
+#about,
+#projects,
+#experience-text,
+#resume,
+#contact {
+    border-bottom: 1px solid var(--border-dark);
 }
 
 /* ======== BUTTONS ======== */
@@ -91,7 +116,7 @@ section {
 /* ======== NAVIGATION BAR ======== */
 .navbar {
     background: var(--bg-dark-secondary);
-    box-shadow: 0 2px 5px rgba(0,0,0,0.2); /* Darker shadow */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
     position: fixed;
     width: 100%;
     top: 0;
@@ -110,7 +135,7 @@ section {
     font-family: var(--font-heading);
     font-size: 1.5rem;
     font-weight: 700;
-    color: var(--text-light-primary); /* Light text */
+    color: var(--text-light-primary);
     display: flex;
     align-items: center;
 }
@@ -118,10 +143,10 @@ section {
 .nav-profile-pic {
     width: 40px;
     height: 40px;
-    border-radius: 50%; /* This makes it a circle */
-    object-fit: cover; /* Prevents stretching */
-    margin-right: 0.75rem; /* Space between pic and name */
-    border: 2px solid var(--border-dark); /* FIX: Use dark border variable */
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 0.75rem;
+    border: 2px solid var(--border-dark);
 }
 
 .nav-menu {
@@ -134,7 +159,7 @@ section {
 }
 
 .nav-menu a {
-    color: var(--text-light-secondary); /* Light text */
+    color: var(--text-light-secondary);
     font-weight: 500;
     transition: color 0.3s ease;
 }
@@ -142,10 +167,9 @@ section {
     color: var(--primary-color);
 }
 
-/* This is the new rule for the active link */
 .nav-menu a.active {
     color: var(--primary-color);
-    font-weight: 700; /* Makes it bold */
+    font-weight: 700;
 }
 
 /* ======== HERO SECTION ======== */
@@ -154,58 +178,44 @@ section {
     display: flex;
     align-items: center;
     text-align: center;
-    padding-top: 60px; /* Offset for fixed navbar */
-    
-    /* This is crucial for the ::before pseudo-element */
-    position: relative; 
-    overflow: hidden; /* Keeps the blur from spilling out */
-    
-    /* This dark overlay now sits on the main element */
+    padding-top: 60px;
+    position: relative;
+    overflow: hidden;
     background-color: rgba(0, 0, 0, 0.6);
 }
 
 .hero::before {
-    /* This pseudo-element holds the blurred background */
     content: '';
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
-    z-index: -1; /* Puts it BEHIND the text and buttons */
-
-    /* REPLACE THIS URL with the path to your background image.
-    */
+    z-index: -1;
     background-image: url('media/laptop.jpg');
     background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
-
-    /* HERE IS THE BLUR! 
-      You can change 4px to 2px (less blur) or 8px (more blur).
-    */
     filter: blur(4px);
-
-    /* Prevents blurry edges from showing */
     transform: scale(1.02);
 }
 
 .hero h1 {
     color: var(--white);
     margin-bottom: 1rem;
-    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 }
 
 .hero .subtitle {
     font-size: 1.25rem;
     margin-bottom: 2rem;
     color: var(--white);
-    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
 }
 
 /* ======== ABOUT SECTION ======== */
 #about {
-    background: var(--bg-dark-primary); /* Main dark background */
+    background: var(--bg-dark-primary);
 }
 
 .about-content {
@@ -228,7 +238,7 @@ section {
 .skills-grid span {
     background: var(--bg-dark-secondary);
     border: 1px solid var(--border-dark);
-    color: var(--text-light-primary); /* Make skill text lighter */
+    color: var(--text-light-primary);
     padding: 0.5rem 1rem;
     border-radius: 5px;
     font-size: 0.9rem;
@@ -249,50 +259,14 @@ section {
 .project-card {
     background: var(--bg-dark-primary);
     border: 1px solid var(--border-dark);
-    border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
     transition: all 0.3s ease;
-    position: relative; 
+    overflow: hidden;
 }
 .project-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
-}
-
-/* ======== PROJECTS SECTION - RIBBON ======== */
-.project-card {
-    position: relative; /* Needed for the ribbon's absolute positioning */
-    /* ... existing project-card styles ... */
-}
-
-.ribbon {
-    width: 120px;
-    height: 120px;
-    overflow: hidden;
-    position: absolute;
-    top: -5px; /* Adjust position */
-    right: -5px; /* Adjust position */
-    z-index: 10;
-}
-
-.ribbon span {
-    position: absolute;
-    display: block;
-    width: 225px;
-    padding: 8px 0;
-    background-color: red; /* Matches your accent color */
-    box-shadow: 0 5px 10px rgba(0,0,0,.1);
-    color: var(--white);
-    font-size: 0.9rem;
-    font-weight: 700;
-    text-shadow: 1px 1px 1px rgba(0,0,0,.2);
-    text-transform: uppercase;
-    text-align: center;
-    
-    /* Rotate the ribbon to the corner */
-    transform: rotate(45deg);
-    right: -45px; /* Adjust position */
-    top: 25px; /* Adjust position */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
 }
 
 .project-image {
@@ -335,35 +309,54 @@ section {
     margin-top: 3rem;
 }
 
-/* ======== CONTACT SECTION ======== */
-#contact {
-    background: var(--bg-dark-secondary); /* matches Projects */
-    text-align: center;
+/* ======== EXPERIENCE TEXT SECTION (For SEO) ======== */
+.experience-text {
+    background: var(--bg-dark-primary);
+    padding: 4rem 0;
+    /* borders now handled by the universal rule above */
 }
 
-#contact p {
-    font-size: 1.1rem;
-    max-width: 600px;
-    margin: 0 auto 2rem auto;
-}
-
-.contact-links {
-    display: flex;
-    justify-content: center;
+.exp-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     gap: 2rem;
 }
 
-.contact-icon {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    font-size: 1rem;
-    font-weight: 500;
-    color: var(--text-light-secondary); /* Light text */
-    transition: color 0.3s ease;
+.exp-block {
+    background: var(--bg-dark-primary);
+    border: 1px solid var(--border-dark);
+    border-radius: 8px;
+    padding: 1.5rem 2rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
 }
-.contact-icon:hover {
+
+.exp-block:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.exp-block h3 {
     color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+.exp-block h4 {
+    color: var(--text-light-primary);
+    margin-top: 0.5rem;
+    margin-bottom: 0.25rem;
+}
+.exp-block ul {
+    padding-left: 1.2rem;
+    margin-top: 0.5rem;
+}
+.exp-block li {
+    margin-bottom: 0.3rem;
+}
+
+@media (max-width: 768px) {
+    .exp-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 /* ======== RESUME SECTION (IMAGE) ======== */
@@ -415,7 +408,6 @@ section {
     font-size: 1.2rem;
 }
 
-/* Responsive fine-tuning */
 @media (max-width: 768px) {
     .resume-viewer {
         max-width: 100%;
@@ -423,11 +415,37 @@ section {
     }
 }
 
-.resume {
-    background: var(--bg-dark-primary);   /* matches About */
+/* ======== CONTACT SECTION ======== */
+#contact {
+    background: var(--bg-dark-primary);
+    text-align: center;
 }
 
-/* Find and replace this rule */
+#contact p {
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto 2rem auto;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.contact-icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--text-light-secondary);
+    transition: color 0.3s ease;
+}
+.contact-icon:hover {
+    color: var(--primary-color);
+}
+
 .contact-icon img {
     width: 40px;
     height: 40px;
@@ -442,14 +460,17 @@ section {
     padding: 2rem 0;
 }
 
-/* ======== RESPONSIVE (for mobile) ======== */
+/* ======== RESPONSIVE (mobile) ======== */
 @media (max-width: 768px) {
-    h1 { font-size: 2.5rem; }
-    h2 { font-size: 2rem; }
+    h1 {
+        font-size: 2.5rem;
+    }
+    h2 {
+        font-size: 2rem;
+    }
 
     .nav-menu {
-        /* Basic mobile menu toggle, can be improved with JS */
-        display: none; 
+        display: none;
     }
 
     .about-content {
